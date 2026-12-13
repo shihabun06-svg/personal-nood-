@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes & Flashcard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Study App</h1>
+
+        <!-- Notes Section -->
+        <section>
+            <h1>My Notes</h1>
+
+            <input type="text" id="noteTitle"
+                placeholder="Enter note title">
+
+            <textarea id="noteText"
+                placeholder="Write your notes..."></textarea>
+
+            <button onclick="addNote()">Save Note</button>
+
+            <div id="notesList"></div>
+        </section>
+
+        <!-- Flashcard Section -->
+        <section>
+            <h2>Flashcards</h2>
+
+            <input type="text" id="question"
+                placeholder="Enter question">
+
+            <input type="text" id="answer"
+                placeholder="Enter answer">
+
+            <button onclick="addCard()">Add Flashcard</button>
+
+            <div id="cardList"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
